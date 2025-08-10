@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакти — Вакуленко & Партнери</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="header">
+  <div class="container nav">
+    <a href="index.html" class="brand">
+      <div class="brand-badge">VP</div>
+      <div class="brand-title"><span class="t1">Вакуленко & Партнери</span><span class="t2">Адвокатське об’єднання</span></div>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Головна</a>
+      <a href="services.html">Послуги</a>
+      <a href="blog.html">Блог</a>
+      <a href="contact.html" class="active">Контакти</a>
+      <a class="btn btn-primary" href="#form">Записатися</a>
+    </nav>
+    <button class="hamburger" aria-label="Меню"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+  </div>
+  <div class="mobile-menu container">
+    <a href="index.html">Головна</a><a href="services.html">Послуги</a><a href="blog.html">Блог</a><a href="contact.html">Контакти</a><a href="#form">Записатися</a>
+  </div>
+</header>
+
+<main>
+<section class="section">
+  <div class="container">
+    <h2>Контакти</h2>
+    <p class="sub">Залиште заявку — ми зв’яжемося найближчим часом.</p>
+    <div class="grid-2">
+      <div class="card">
+        <h3 id="form">Запис на консультацію</h3>
+        <form id="contact-form" class="form" novalidate>
+          <div class="success">Дякуємо! Заявку надіслано. Ми зв’яжемося з вами.</div>
+          <div class="error">Будь ласка, заповніть обов’язкові поля (Ім’я та Телефон).</div>
+
+          <div>
+            <label for="name">Ім’я *</label>
+            <input id="name" name="name" class="input" placeholder="Ваше ім’я" required>
+          </div>
+          <div>
+            <label for="phone">Телефон *</label>
+            <input id="phone" name="phone" class="input" placeholder="+38 (0XX) XXX-XX-XX" required>
+            <div class="helper">Або натисніть: <a href="tel:+380675200225">067&nbsp;520&nbsp;02&nbsp;25</a></div>
+          </div>
+          <div>
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" class="input" placeholder="you@example.com">
+          </div>
+          <div>
+            <label for="topic">Тема</label>
+            <select id="topic" name="topic" class="select">
+              <option value="">Оберіть тему (необов’язково)</option>
+              <option>Кримінальне право</option>
+              <option>Адміністративні спори</option>
+              <option>Військове право</option>
+              <option>Пенсійні справи</option>
+              <option>Трудові спори</option>
+              <option>Адмінправопорушення / ДТП</option>
+              <option>Інше питання</option>
+            </select>
+          </div>
+          <div>
+            <label for="message">Коротко про ситуацію</label>
+            <textarea id="message" name="message" class="textarea" placeholder="Опишіть вашу ситуацію..."></textarea>
+          </div>
+          <div>
+            <label for="file">Додати файл (за бажанням)</label>
+            <input id="file" name="file" type="file" class="file" accept=".pdf,.jpg,.jpeg,.png,.doc,.docx">
+            <div class="helper">Напр., фото документа або скан постанови</div>
+          </div>
+          <button class="btn btn-primary" type="submit">Надіслати</button>
+        </form>
+      </div>
+      <div class="card">
+        <h3>Офіс та контакти</h3>
+        <p><strong>Адреса:</strong> Кропивницький, вул. Покровська 73а</p>
+        <p><strong>Телефон:</strong> <a href="tel:+380675200225">067&nbsp;520&nbsp;02&nbsp;25</a></p>
+        <p><strong>Години:</strong> Пн–Пт 9:00–18:00</p>
+        <div class="map">
+          <iframe title="Мапа офісу" width="100%" height="240" style="border:0"
+            loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Кропивницький,вулиця%20Покровська%2073а&output=embed"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container foot-flex"><div>© 2025 Вакуленко та Партнери</div><div><a href="tel:+380675200225">067&nbsp;520&nbsp;02&nbsp;25</a> · Кропивницький, Покровська 73а</div></div>
+  <script src="main.js"></script>
+</footer>
+</body>
+</html>
